@@ -56,17 +56,6 @@ models applied to real-world problems such as:
 
 ------------------------------------------------------------------------
 
-## 🚀 Getting Started
-
-``` bash
-git clone https://github.com/your-username/ai-ml-projects.git
-cd ai-ml-projects
-pip install -r requirements.txt
-jupyter notebook
-```
-
-------------------------------------------------------------------------
-
 ## 🎯 Goals
 
 -   Build ML portfolio
